@@ -37,4 +37,4 @@ git push -f
 
 ## GitHub 上でのサジェスチョンのバッチ適用
 
-（記入中）
+修正提案機能およびそれをバッチにまとめて1コミットで適用する方法： https://qiita.com/YusukeHosonuma/items/99cb430c7723bf991cfa
