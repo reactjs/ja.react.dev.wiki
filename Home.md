@@ -1,4 +1,4 @@
-# reactjs.org 日本語翻訳プロジェクト
+# react.dev 日本語翻訳プロジェクト
 
 **（2023 年 5 月: ja.react.dev 対応）**
 
